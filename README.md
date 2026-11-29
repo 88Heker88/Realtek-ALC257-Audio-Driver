@@ -52,7 +52,7 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
    * `intcoed.inf`
    * `detectionverificationdrv.inf`
 4. Reboot.
-5. Download the latest `.zip` archive from the [**Releases**](../../releases) page on GitHub.
+5. Download the latest `.zip` archive from the [**Releases**](https://github.com/88Heker88/Realtek-ALC257-Audio-Driver/releases/latest) page on GitHub.
 6. Extract the `Realtek ALC257 Audio Driver` folder anywhere on your PC.
 7. Double-click `install.bat` and accept the Administrator (UAC) prompt.
 8. Wait for all three `.inf` packages to report **"Driver package added successfully"**.

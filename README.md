@@ -40,20 +40,22 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 ## Installation
 
-1. Use [DDU (Display Driver Uninstaller)](https://www.guru3d.com/download/display-driver-uninstaller-download/) to uninstall your audio drivers.
+*(Tip: Disconnect from Wi-Fi/Ethernet before starting so Windows Update doesn't silently reinstall the bloated drivers on reboot.)*
+
+1. Use [DDU (Display Driver Uninstaller)](https://www.guru3d.com/download/display-driver-uninstaller-download/) to uninstall your Realtek audio drivers.
 2. Reboot.
-3. Carefully remove your Intel SST Drivers using [RAPR](https://github.com/lostindark/DriverStoreExplorer):
-   1. `intcoed\_oemlibpath.inf`
-   2. `intcaudiobus.inf`
-   3. `intcoed.inf`
-   4. `detectionverificationdrv.inf`
+3. Carefully remove these Intel SST drivers using [RAPR (DriverStore Explorer)](https://github.com/lostindark/DriverStoreExplorer) (check **Force Deletion** if needed):
+   * `intcoed_oemlibpath.inf`
+   * `intcaudiobus.inf`
+   * `intcoed.inf`
+   * `detectionverificationdrv.inf`
 4. Reboot.
-5. Download the latest **".zip"** archive from the Releases page on GitHub.
-6. Extract the **"Realtek ALC257 Audio Driver"** folder anywhere on your PC.
-7. Double-click **"install.bat"** and accept the Administrator (UAC) prompt.
-8. Wait for all three **".inf"** packages to report **"Driver package added successfully"**.
+5. Download the latest `.zip` archive from the **Releases** page on GitHub.
+6. Extract the `Realtek ALC257 Audio Driver` folder anywhere on your PC.
+7. Double-click `install.bat` and accept the Administrator (UAC) prompt.
+8. Wait for all three `.inf` packages to report **"Driver package added successfully"**.
 9. Reboot.
-10. Enjoy.
+10. Enjoy raw audio!
 
 ---
 

@@ -4,7 +4,7 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 ## Why This Exists
 
-* **Eliminates the Shutdown Pop:** Microsoft's generic `HdAudio.sys` driver lacks Realtek's proprietary shutdown (S5) depop/clamp sequences, causing a sharp metallic pop in sensitive IEMs when the motherboard cuts power. This package uses Realtek's native kernel driver (`RTKVHD64.sys`) to clamp the output cleanly on shutdown.
+* **Eliminates the Shutdown Pop:** Microsoft's High Definition Driver `HdAudio.sys` lacks Realtek's proprietary shutdown (S5) depop/clamp sequences, causing a sharp metallic pop in sensitive IEMs when the motherboard cuts power. This package uses Realtek's native kernel driver (`RTKVHD64.sys`) to clamp the output cleanly on shutdown.
 * **100% Raw Audio & Mic:** Strips out all OEM DSP processing, audio enhancements, and background services so you get a flat, uncolored signal (ideal for Equalizer APO) and raw microphone array input.
 * **BIOS-Compatible Bus:** Because the Lenovo LOQ BIOS locks the Intel audio controller into SST mode (`CC_0401`), Microsoft's generic `HDAudBus.sys` fails with Code 10. This package includes only the bare minimum Intel SST Bus and OED drivers required to initialize the codec.
 
@@ -40,11 +40,20 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 ## Installation
 
-1. Download the latest `.zip` archive from the **[Releases](../../releases)** page.
-2. Extract the `Realtek ALC257 Audio Driver` folder anywhere on your PC.
-3. Double-click **`install.bat`** and accept the Administrator (UAC) prompt.
-4. Wait for all three `.inf` packages to report `Driver package added successfully`.
-5. **Reboot your PC** to load the new driver stack.
+1. Use [DDU (Display Driver Uninstaller)](https://www.guru3d.com/download/display-driver-uninstaller-download/) to uninstall your audio drivers.
+2. Reboot.
+3. Carefully remove your Intel SST Drivers using [RAPR](https://github.com/lostindark/DriverStoreExplorer):
+   1. intcoed\_oemlibpath.inf
+   2. intcaudiobus.inf
+   3. intcoed.inf
+   4. detectionverificationdrv.inf
+4. Reboot.
+5. Download the latest **".zip"** archive from the Releases page on GitHub.
+6. Extract the **"Realtek ALC257 Audio Driver"** folder anywhere on your PC.
+7. Double-click **"install.bat"** and accept the Administrator (UAC) prompt.
+8. Wait for all three **".inf"** packages to report **"Driver package added successfully"**.
+9. Reboot.
+10. Enjoy.
 
 ---
 

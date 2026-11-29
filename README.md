@@ -2,7 +2,7 @@
 
 A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** laptops using the **Realtek ALC257** codec and **Intel Smart Sound Technology (SST)** controller.
 
-**Note:** Intel LOQ models only—AMD models do not use Intel SST
+**Note:** Intel LOQ models only, AMD models do not use Intel SST.
 
 ## Why This Exists
 

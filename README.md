@@ -1,6 +1,7 @@
 # Bare-Bone Realtek ALC257 + Intel SST Audio Driver
 
 A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** laptops using the **Realtek ALC257** codec and **Intel Smart Sound Technology (SST)** controller.
+**Note:** Intel LOQ models only—AMD models do not use Intel SST
 
 ## Why This Exists
 
@@ -50,7 +51,7 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
    * `intcoed.inf`
    * `detectionverificationdrv.inf`
 4. Reboot.
-5. Download the latest `.zip` archive from the **Releases** page on GitHub.
+5. Download the latest `.zip` archive from the [**Releases**](../../releases) page on GitHub.
 6. Extract the `Realtek ALC257 Audio Driver` folder anywhere on your PC.
 7. Double-click `install.bat` and accept the Administrator (UAC) prompt.
 8. Wait for all three `.inf` packages to report **"Driver package added successfully"**.

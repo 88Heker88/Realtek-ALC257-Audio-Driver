@@ -8,7 +8,7 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 * **Eliminates the Shutdown Pop:** Microsoft's High Definition Driver `HdAudio.sys` lacks Realtek's proprietary shutdown (S5) depop/clamp sequences, causing a sharp metallic pop in sensitive IEMs when the motherboard cuts power. This package uses Realtek's native kernel driver (`RTKVHD64.sys`) to clamp the output cleanly on shutdown.
 * **100% Raw Audio & Mic:** Strips out all OEM DSP processing, audio enhancements, and background services so you get a flat, uncolored signal (ideal for Equalizer APO) and raw microphone array input.
-* **BIOS-Compatible Bus:** Because the Lenovo LOQ BIOS locks the Intel audio controller into SST mode (`CC_0401`), Microsoft's generic `HDAudBus.sys` fails with Code 10. This package includes only the bare minimum Intel SST Bus and OED drivers required to initialize the codec.
+* **BIOS-Compatible Bus:** Because the Lenovo LOQ BIOS locks the Intel audio controller into SST mode (`CC_0401`), Microsoft's High Definition Audio Bus `HDAudBus.sys` fails with Code 10. This package includes only the bare minimum Intel SST Bus and OED drivers required to initialize the codec.
 
 ---
 

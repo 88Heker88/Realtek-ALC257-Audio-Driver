@@ -36,8 +36,11 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 * `Intel_SST\IntcAudioBus.inf` — Intel SST Bus driver (`10.29.0.12181`)
 * `Intel_SST\IntcOED.inf` — Intel SST OED driver & required firmware/topology dependencies
 * `Realtek_Codec\HDXLVSST.inf` — Bare Realtek ALC257 kernel driver (`RTKVHD64.sys`, `Codec_9879.1`)
-* `install.bat` — Portable script, self-elevating `pnputil` installer
-* the contents of the ".bat" script
+* `install.bat` — Portable script, self-elevating installer built on `pnputil`
+
+---
+
+## What `install.bat` does?
 ```
 @echo off
 setlocal

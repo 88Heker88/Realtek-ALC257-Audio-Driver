@@ -40,8 +40,8 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 ---
 
-## What `install.bat` does?
-```
+## What `install.bat` does
+```bat
 @echo off
 setlocal
 

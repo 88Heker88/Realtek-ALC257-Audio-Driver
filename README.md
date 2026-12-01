@@ -25,6 +25,13 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 
 ## Package Contents
 
+### Stripped Out (Zero Bloat)
+* ❌ Nahimic / A-Volute APO & Services
+* ❌ AISpeech APO & Voice Services
+* ❌ Realtek APO (`RltkAPOU64.dll`) & Audio Console (HSA)
+* ❌ Realtek Background Services (`RtkAudUService64.exe`)
+* ❌ OEM Extension INFs (`ExtRtk`) & Unused SST Sub-Drivers
+
 ### Included (Bare-Bone Stack)
 * `Intel_SST\IntcAudioBus.inf` — Intel SST Bus driver (`10.29.0.12181`)
 * `Intel_SST\IntcOED.inf` — Intel SST OED driver & required firmware/topology dependencies
@@ -60,13 +67,6 @@ echo.
 echo Done! Reboot your PC to apply the drivers.
 pause
 ```
-
-### Stripped Out (Zero Bloat)
-* ❌ Nahimic / A-Volute APO & Services
-* ❌ AISpeech APO & Voice Services
-* ❌ Realtek APO (`RltkAPOU64.dll`) & Audio Console (HSA)
-* ❌ Realtek Background Services (`RtkAudUService64.exe`)
-* ❌ OEM Extension INFs (`ExtRtk`) & Unused SST Sub-Drivers
 
 ---
 

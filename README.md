@@ -39,7 +39,7 @@ A stripped-down, bloat-free audio driver package for **Lenovo LOQ (83GS)** lapto
 * `install.bat` — Portable script, self-elevating `pnputil` installer
 * the contents of the ".bat" script
 ```
-  @echo off
+@echo off
 setlocal
 
 :: Auto-elevate to Administrator if not already running as admin

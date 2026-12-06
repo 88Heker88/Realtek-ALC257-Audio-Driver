@@ -86,7 +86,7 @@ pause
    * `detectionverificationdrv.inf`
 4. Reboot.
 5. Download the repository [**code as .zip**](https://github.com/88Heker88/Realtek-ALC257-Audio-Driver/archive/refs/heads/main.zip) or from [**Releases**](https://github.com/88Heker88/Realtek-ALC257-Audio-Driver/releases/latest).
-6. Extract the `.zip` folder anywhere on your PC.
+6. Extract the `.zip` file anywhere on your PC.
 7. Double-click `install.bat` and accept the Administrator (UAC) prompt.
 8. Wait for all three `.inf` packages to report **"Driver package added successfully"**.
 9. Reboot.

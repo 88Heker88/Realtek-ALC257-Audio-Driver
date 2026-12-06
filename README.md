@@ -2,14 +2,16 @@
 
 A stripped-down, bloat-free audio driver package for **LOQ 15IAX9 - Type 83GS** laptops using the **Realtek ALC257** codec and **Intel Smart Sound Technology (SST)** controller.
 
-## Source:
+## Source
 * Extracted from Lenovo's **Realtek Audio Driver for Windows 11 (64-bit) - LOQ 15IRX9 / 15IAX9**, version **6.0.9879.1_SST12181_AISPeech1.4.2.55**, released **31 Dec 2025**, [**link**](https://download.lenovo.com/consumer/mobiles/ttl30h7f9vrewgf0.exe).
 * **SHA256:** `d91489ac72135a3be61252ef8ad7440a924e9d04079e72ebec13994456440d3a`
 
-## Rollback:
+## Rollback
 If you end up with no sound, you can run Lenovo's official driver to get the full stock driver back.
 
 **Note:** Intel LOQ models only, AMD models do not use Intel SST.
+
+---
 
 ## Why This Exists
 

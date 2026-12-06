@@ -7,7 +7,7 @@ A stripped-down, bloat-free audio driver package for **LOQ 15IAX9 - Type 83GS** 
 * **SHA256:** `d91489ac72135a3be61252ef8ad7440a924e9d04079e72ebec13994456440d3a`
 
 ## Rollback
-If you end up with no sound, you can run Lenovo's official driver to get the full stock driver back.
+If you end up with no sound, you can run Lenovo's [**official driver**](https://download.lenovo.com/consumer/mobiles/ttl30h7f9vrewgf0.exe) to get the full stock driver back.
 
 **Note:** Intel LOQ models only, AMD models do not use Intel SST.
 
